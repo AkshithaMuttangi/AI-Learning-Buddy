@@ -1,9 +1,12 @@
 # GanikAI - AI Learning Buddy
 
-## Overview
+>  A beginner-friendly learning project built using **Python**, **Streamlit**, and the **Google Gemini API** to explore prompt engineering and AI-powered educational applications.
 
-AI Learning Buddy is an simple AI-powered educational web application built using **Python**, **Streamlit**, and the **Google Gemini API**. It helps learners understand any topic by providing simple explanations, real-life examples, quizzes, and interactive AI-generated responses.
+##  About
 
+AI Learning Buddy is an AI-powered educational web application that helps learners understand any topic through simple explanations, real-life examples, AI-generated quizzes, and interactive responses. The application uses prompt engineering and role prompting to provide a personalized and beginner-friendly learning experience.
+
+This project was developed as part of an course assignment to demonstrate the integration of Generative AI with a Streamlit web application.
 ##  Features
 
 -  Explain any topic in simple language

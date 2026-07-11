@@ -20,15 +20,23 @@ AI Learning Buddy is an simple AI-powered educational web application built usin
 - Google Colab
 - ngrok (for local deployment)
 
-## Project Structure
+##  Project Structure
 
-```
+```text
 AI-Learning-Buddy/
 │── app.py
 │── requirements.txt
 │── README.md
 │── .gitignore
+│
+└── screenshots/
+    ├── home.jpeg
+    ├── explain_concept.jpeg
+    ├── example.jpeg
+    ├── generate_quiz.jpeg
+    └── response1.jpeg
 ```
+
 
 ## Installation
 

@@ -1,0 +1,4 @@
+streamlit
+google-generativeai
+pyngrok
+google colab notebook(optional)
